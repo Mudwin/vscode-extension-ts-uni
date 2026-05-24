@@ -1,5 +1,6 @@
 import * as vscode from "vscode";
 import markdownItContainer from "markdown-it-container";
+import emojiPlugin from "markdown-it-emoji";
 
 export function activate(context: vscode.ExtensionContext) {
   return {
@@ -39,6 +40,8 @@ export function activate(context: vscode.ExtensionContext) {
           }
         },
       });
+
+      md.use(emojiPlugin);
 
       return md;
     },
