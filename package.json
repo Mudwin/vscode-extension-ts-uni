@@ -21,7 +21,10 @@
     "markdown.previewStyles": [
       "./styles/github-style.css"
     ],
-    "markdown.markdownItPlugins": true
+    "markdown.markdownItPlugins": true,
+    "markdown.previewScripts": [
+      "./scripts/preview.js"
+    ]
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",
