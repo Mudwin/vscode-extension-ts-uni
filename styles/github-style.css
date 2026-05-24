@@ -1,0 +1,42 @@
+body {
+  background-color: #f6f8fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+  color: #0366d6;
+  border-bottom: 1px solid #0366d6;
+  padding-bottom: 5px;
+}
+
+pre {
+  background-color: #ffffff;
+  border: 1px solid #d1d5da;
+  overflow: auto;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(27, 31, 35, 0.12);
+  transition-duration: 0.3s;
+}
+
+pre:hover {
+  box-shadow: 0 4px 12px rgba(27, 31, 35, 0.2);
+  transform: translateY(-2px);
+}
+
+code {
+  background-color: rgba(27, 31, 35, 0.05);
+  font-family: "Liberation Mono", monospace;
+  border-radius: 3px;
+  padding: 3px 6px;
+}
+
+blockquote {
+  border-left: 4px solid #dfe2e5;
+  margin: 0;
+  padding-inline: 16px;
+  color: #6a737d;
+  background-color: #fff;
+  border-radius: 0 3px 3px 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}

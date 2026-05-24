@@ -17,6 +17,9 @@
         "command": "helloworld.helloWorld",
         "title": "Hello World"
       }
+    ],
+    "markdown.previewStyles": [
+      "./styles/github-style.css"
     ]
   },
   "scripts": {
