@@ -1,6 +1,6 @@
 import * as vscode from "vscode";
 import markdownItContainer from "markdown-it-container";
-import emojiPlugin from "markdown-it-emoji";
+import { full as emojiPlugin } from "markdown-it-emoji";
 
 export function activate(context: vscode.ExtensionContext) {
   return {

@@ -1,12 +1,24 @@
 body {
   background-color: #f6f8fa;
+  color: #24292e;
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
-h1 {
+body.vscode-body h1 {
   color: #0366d6;
-  border-bottom: 1px solid #0366d6;
+  border-bottom: 1px solid #0366d6 !important;
   padding-bottom: 5px;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #24292e;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
 }
 
 pre {
@@ -29,6 +41,7 @@ code {
   font-family: "Liberation Mono", monospace;
   border-radius: 3px;
   padding: 3px 6px;
+  color: #24292e;
 }
 
 blockquote {
@@ -67,6 +80,15 @@ blockquote {
 
 .spoiler details[open] summary {
   margin-bottom: 8px;
+}
+
+.mermaid {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #d1d5da;
+  margin: 16px 0;
+  overflow-x: auto;
 }
 
 @keyframes fadeIn {
